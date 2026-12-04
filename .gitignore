@@ -1,1 +1,4 @@
 dist/
+
+# Local clasp clone of the Order Desk Apps Script (contains PINs/config; never commit)
+order-desk/
