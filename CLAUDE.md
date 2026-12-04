@@ -30,6 +30,10 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 - Netlify (planned): `netlify.toml` copies only public files (`*.html`, `robots.txt`, `sitemap.xml`,
   `css/`, `js/`, `images/`) into `dist/` and publishes that — CLAUDE.md and other internal files
   are never deployed. Add any new public top-level file to that copy command.
+- `orders.html` + `order-desk.webmanifest` + `images/*order-desk*` icons: hidden team-only launcher for the
+  Order Desk (Apps Script web app). Not linked, not in the sitemap, noindex. It redirects straight to the app; it
+  exists so phones show the Mechi logo on the home screen. Setup/instructions: `https://mechihouse.com/orders.html#setup`.
+  If the Order Desk's live deployment URL ever changes, update `ORDER_DESK` (and the noscript link) in `orders.html`.
 - `404.html` uses root-absolute paths; `sitemap.xml` lists every public page — update it when
   adding or removing pages.
 
