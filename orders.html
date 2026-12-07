@@ -2,70 +2,76 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mechi Order Desk</title>
-<!-- Team-only launcher for the Order Desk (Apps Script web app). Not linked anywhere on the site,
-     not in sitemap.xml, not indexed. Opening it jumps straight to the Order Desk; it exists only so
-     phones show the Mechi logo when it is added to the home screen. Setup instructions: /orders.html#setup -->
+<!-- Team-only launcher for the Order Desk (Apps Script web app). Not linked anywhere on the site, not in
+     sitemap.xml, not indexed. Opened from the home screen it shows the Order Desk full-screen like an app;
+     /orders.html#setup shows how to add it to the home screen. -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Order Desk">
 <meta name="application-name" content="Order Desk">
-<meta name="theme-color" content="#F7F3EE">
+<meta name="theme-color" content="#1A1A1A">
 <link rel="apple-touch-icon" href="images/apple-touch-icon-order-desk.png">
 <link rel="icon" type="image/png" sizes="192x192" href="images/order-desk-icon-192.png">
 <link rel="manifest" href="order-desk.webmanifest">
 <script>
-  // The Order Desk itself (sign-in with PIN happens there).
+  // The Order Desk itself (sign-in with PIN happens there). It must allow framing (doGet: XFrameOptionsMode.ALLOWALL).
   var ORDER_DESK = 'https://script.google.com/macros/s/AKfycbwm7HDh5OjZ7rx2PbT3ShfsfLu56GDxWvh-H2wB5ygjTaFGjm_uLBiWl5OGiYLTAYZ9/exec';
-  if (location.hash === '#setup') {
-    // Show the setup instructions, but drop "#setup" from the address so the saved home-screen icon opens the Order Desk directly.
+  var SETUP = location.hash === '#setup';
+  if (SETUP) {
+    // Drop "#setup" from the address so the icon saved to the home screen opens the Order Desk, not these instructions.
     history.replaceState(null, '', location.pathname);
-  } else {
-    location.replace(ORDER_DESK);
+    document.documentElement.className = 'setup';
   }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=DM+Sans:wght@400;600&display=swap">
 <style>
-  body { margin: 0; background: #F7F3EE; color: #1A1A1A; font: 400 17px/1.55 'DM Sans', sans-serif; }
-  main { max-width: 440px; margin: 0 auto; padding: 36px 22px 48px; text-align: center; }
-  img { width: 132px; height: 132px; border-radius: 28px; box-shadow: 0 4px 18px rgba(26,26,26,.12); }
-  h1 { font: 600 32px/1.15 'Cormorant Garamond', serif; margin: 22px 0 6px; }
-  .lead { margin: 0 0 26px; color: #5a5249; }
-  .btn { display: block; background: #B5201B; color: #fff; text-decoration: none; font-weight: 600; padding: 15px 18px; border-radius: 12px; }
-  .steps { text-align: left; background: #fff; border: 1px solid #e6ddd2; border-radius: 14px; padding: 6px 20px 10px; margin: 26px 0 0; }
-  .steps h2 { font: 600 16px/1.3 'DM Sans', sans-serif; color: #A88040; margin: 16px 0 6px; }
-  .steps ol { margin: 0 0 6px; padding-left: 22px; }
-  .steps li { margin: 4px 0; }
-  .note { font-size: 14px; color: #7a7066; margin-top: 22px; }
+  html, body { margin: 0; height: 100%; background: #1A1A1A; overflow: hidden; }
+  #desk { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; background: #1A1A1A; }
+  #setup { display: none; }
+  html.setup, html.setup body { background: #F7F3EE; overflow: auto; height: auto; }
+  html.setup #desk { display: none; }
+  html.setup #setup { display: block; color: #1A1A1A; font: 400 17px/1.55 'DM Sans', sans-serif; }
+  #setup main { max-width: 440px; margin: 0 auto; padding: 36px 22px 48px; text-align: center; }
+  #setup img { width: 132px; height: 132px; border-radius: 28px; box-shadow: 0 4px 18px rgba(26,26,26,.12); }
+  #setup h1 { font: 600 32px/1.15 'Cormorant Garamond', serif; margin: 22px 0 6px; }
+  #setup .lead { margin: 0 0 26px; color: #5a5249; }
+  #setup .steps { text-align: left; background: #fff; border: 1px solid #e6ddd2; border-radius: 14px; padding: 6px 20px 10px; }
+  #setup .steps h2 { font: 600 16px/1.3 'DM Sans', sans-serif; color: #A88040; margin: 16px 0 6px; }
+  #setup .steps ol { margin: 0 0 6px; padding-left: 22px; }
+  #setup .steps li { margin: 4px 0; }
+  #setup .note { font-size: 14px; color: #7a7066; margin-top: 22px; }
 </style>
 </head>
 <body>
-<main>
-  <img src="images/order-desk-icon-512.png" alt="Mechi — House of Uniforms" width="132" height="132">
-  <h1>Mechi Order Desk</h1>
-  <p class="lead">Save this page on your phone’s home screen once. After that, the Mechi logo opens the Order Desk directly.</p>
-
-  <div class="steps">
-    <h2>iPhone (Safari)</h2>
-    <ol>
-      <li>Tap the <b>Share</b> button (square with an arrow).</li>
-      <li>Scroll down and tap <b>Add to Home Screen</b>.</li>
-      <li>Tap <b>Add</b>.</li>
-    </ol>
-    <h2>Android (Chrome)</h2>
-    <ol>
-      <li>Tap the <b>⋮</b> menu at the top right.</li>
-      <li>Tap <b>Add to Home screen</b>, then <b>Add</b>.</li>
-    </ol>
-  </div>
-
-  <p style="margin-top:26px"><a class="btn" id="open" href="#">Open the Order Desk</a></p>
-  <p class="note">For the Mechi team only. You will sign in with your PIN as usual.</p>
-</main>
-<script>document.getElementById('open').href = ORDER_DESK;</script>
-<noscript><p style="text-align:center"><a href="https://script.google.com/macros/s/AKfycbwm7HDh5OjZ7rx2PbT3ShfsfLu56GDxWvh-H2wB5ygjTaFGjm_uLBiWl5OGiYLTAYZ9/exec">Open the Order Desk</a></p></noscript>
+<div id="setup">
+  <main>
+    <img src="images/order-desk-icon-512.png" alt="Mechi — House of Uniforms" width="132" height="132">
+    <h1>Mechi Order Desk</h1>
+    <p class="lead">Save this page on your phone’s home screen once. After that, the Mechi logo opens the Order Desk like an app.</p>
+    <div class="steps">
+      <h2>iPhone (Safari)</h2>
+      <ol>
+        <li>Tap the <b>Share</b> button (square with an arrow).</li>
+        <li>Scroll down and tap <b>Add to Home Screen</b>.</li>
+        <li>Tap <b>Add</b>.</li>
+      </ol>
+      <h2>Android (Chrome)</h2>
+      <ol>
+        <li>Tap the <b>⋮</b> menu at the top right.</li>
+        <li>Tap <b>Add to Home screen</b> (or <b>Install app</b>), then confirm.</li>
+      </ol>
+    </div>
+    <p class="note">For the Mechi team only. You will sign in with your PIN as usual.</p>
+  </main>
+</div>
+<iframe id="desk" title="Mechi Order Desk" allow="clipboard-write"></iframe>
+<script>if (!SETUP) document.getElementById('desk').src = ORDER_DESK;</script>
+<noscript><p style="color:#F7F3EE;text-align:center;font:16px sans-serif;padding:24px"><a style="color:#F7F3EE" href="https://script.google.com/macros/s/AKfycbwm7HDh5OjZ7rx2PbT3ShfsfLu56GDxWvh-H2wB5ygjTaFGjm_uLBiWl5OGiYLTAYZ9/exec">Open the Order Desk</a></p></noscript>
 </body>
 </html>
