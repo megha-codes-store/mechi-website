@@ -34,6 +34,11 @@ Canonical links use `https://mechihouse.com/<page>.html`.
   preview, merge to `main` only after founder approval — merging publishes. `netlify.toml` copies only public files (`*.html`, `robots.txt`, `sitemap.xml`,
   `css/`, `js/`, `images/`, `videos/`) into `dist/` and publishes that — CLAUDE.md and other internal files
   are never deployed. Add any new public top-level file to that copy command.
+- `orders.html` + `order-desk.webmanifest` + `images/*order-desk*` icons: hidden team-only launcher for the
+  Order Desk (Apps Script web app). Not linked, not in the sitemap, noindex. Opened from the home screen it shows
+  the app full-screen in an iframe (standalone web app); `orders.html#setup` shows add-to-home-screen steps.
+  Needs the Apps Script `doGet` to use `XFrameOptionsMode.ALLOWALL` (done in v27). If the Order Desk's live
+  deployment URL ever changes, update `ORDER_DESK` (and the noscript link) in `orders.html`.
 - `404.html` uses root-absolute paths; `sitemap.xml` lists every public page — update it when
   adding or removing pages.
 
