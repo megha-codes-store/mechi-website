@@ -10,7 +10,9 @@ build step. Live at https://mechihouse.com (Netlify; domain registered at Namech
 - `about.html` (story + Why Mechi `#why-mechi` + reach), `what-we-make.html` ("All Uniforms"), `contact.html`
 - Sector pages: `healthcare-uniforms.html`, `hospitality-uniforms.html`,
   `corporate-uniforms.html`, `school-uniforms.html` — all share one template
-  (hero banner, categories, design showcase, customisation grid, why Mechi, CTA)
+  (hero banner, categories, customisation grid, why Mechi / how it works, CTA).
+  The placeholder "Design Showcase" tiles and the hospitality "Trusted By" logo placeholders were removed
+  (Dec 2026, trust/scam feedback); re-add each only when it has real photos / approved client logos
 - `insights.html` + `blog-choosing-scrub-fabric.html`
 - `css/style.css` — all styling; `js/site.js` — mobile menu toggle (loaded on every page)
 - `images/` — logo (`logo-header.png` / `logo-white-trim.png` are cropped versions used in header/footer),
@@ -79,8 +81,8 @@ Canonical links use `https://mechihouse.com/<page>.html`.
   only for local clients on measured pieces; reorders any size.
 
 - All pages exist and every internal link works.
-- Product photos are intentionally hidden: product images were replaced with placeholder
-  tiles; only the hero/slider banners show. Photo files remain in `images/` for reuse.
+- Product photos are intentionally hidden (files remain in `images/` for reuse); no placeholder tiles
+  are shown any more. Never ship visible placeholders ("Client logo", "coming soon", empty photo boxes).
 - Working sector by sector to completion. **Next: Hospitality page**, where "complete" means
   real product photos, an accurate product list and details, reviewed/locked copy, and client proof.
 - Open questions for Hospitality: roles and garments supplied; fabrics and colours; photos
