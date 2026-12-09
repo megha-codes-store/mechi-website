@@ -56,7 +56,8 @@ Canonical links use `https://mechihouse.com/<page>.html`.
   WhatsApp card on the Contact page). Call numbers shown in every footer + Contact page: +91 77975 10044 and
   +91 90935 67332. The old +91 70017 61444 was removed everywhere (founder request) — never re-add it.
 - GSTIN (founder-supplied, checksum-verified): 19AAXFR7569N1ZQ — shown in every footer and on the Contact page.
-  Street address: NOT yet on the site — the Google profile can't be read from here; founders to paste it.
+  Address: founders chose to show only "Siliguri, West Bengal" for now (Dec 2026) — no street address.
+  Add the full address later only when the founders supply it (Google profile can't be read from here).
 - Google Business Profile: https://share.google/YMsmUgdIj2UiPlhGZ (linked in every footer + contact page)
 - Email info@mechihouse.com (free ImprovMX forwarding to the founders' Gmail mechi.uniforms@gmail.com —
   receive-only; MX + SPF TXT records live in Netlify DNS, do not delete them); Instagram mechi_uniforms;
