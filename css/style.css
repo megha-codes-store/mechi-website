@@ -804,6 +804,15 @@ footer.site-footer {
 .sc-list li { font-size: 0.84rem; color: var(--black); padding: 9px 0; border-bottom: 1px solid var(--line); }
 .sector-card .sc-link { margin-top: auto; font-size: 0.86rem; font-weight: 600; color: var(--red); }
 
+/* Founder portraits (About). Drop the "one" class once both founders have photos. */
+.founder-portraits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; width: 100%; max-width: 560px; justify-self: center; }
+.founder-portraits.one { grid-template-columns: 1fr; max-width: 400px; }
+.founder-card { margin: 0; }
+.founder-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 4px; background: var(--cream-deep); }
+.founder-card figcaption { padding-top: 14px; }
+.founder-card strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 700; line-height: 1.2; color: var(--black); }
+.founder-card span { font-size: 0.85rem; color: var(--mgray); }
+
 /* Founder / company LinkedIn links (About) */
 .founder-links { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); }
 .founder-links a { font-size: 0.92rem; font-weight: 600; color: var(--red); }

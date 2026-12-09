@@ -17,7 +17,9 @@ build step. Live at https://mechihouse.com (Netlify; domain registered at Namech
 - `css/style.css` — all styling; `js/site.js` — mobile menu toggle (loaded on every page)
 - `images/` — logo (`logo-header.png` / `logo-white-trim.png` are cropped versions used in header/footer),
   favicon, hero photos (`hero2-<sector>.jpg` + `-768/-1536.webp` via srcset; used on home and sector pages),
-  `og-image.jpg` (link-preview card), product photos
+  `og-image.jpg` (link-preview card), `founder-megha*.jpg/.webp` (real photo, About page; EXIF stripped),
+  product photos. Sanchit's photo is pending — add a second `.founder-card` and drop the `one` class
+  on `.founder-portraits` in about.html
 - `videos/` — `craft-*.mp4` (muted 720×540 H.264 loops; stabilised, colour-graded, 0.8× speed, cream fades; cropped to hands/fabric, no faces or workshop
   identifiers) + `.jpg` posters; played only on screen by `js/site.js`. Removed from the home page at the
   founders' request (Nov 2026); files, CSS (`.craft-grid`) and JS kept for when videos return.
