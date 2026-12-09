@@ -2,20 +2,25 @@
 
 Static multi-page website for Mechi — House of Uniforms, a premium B2B uniform
 manufacturer in Siliguri, West Bengal. Plain HTML + one shared stylesheet; no
-build step. Domain: https://mechihouse.com (not live yet).
+build step. Live at https://mechihouse.com (Netlify; domain registered at Namecheap, Netlify DNS).
 
 ## Structure
 
-- `index.html` — home (4-slide hero slider, sector cards, trust band, How It Works, reach path)
+- `index.html` — home (4-slide hero slider, sector cards, trust band, How It Works, branding, reach path)
 - `about.html` (story + Why Mechi `#why-mechi` + reach), `what-we-make.html` ("All Uniforms"), `contact.html`
 - Sector pages: `healthcare-uniforms.html`, `hospitality-uniforms.html`,
   `corporate-uniforms.html`, `school-uniforms.html` — all share one template
-  (hero banner, categories, design showcase, customisation grid, why Mechi, CTA)
+  (hero banner, categories, customisation grid, why Mechi / how it works, CTA).
+  The placeholder "Design Showcase" tiles and the hospitality "Trusted By" logo placeholders were removed
+  (Dec 2026, trust/scam feedback); re-add each only when it has real photos / approved client logos
 - `insights.html` + `blog-choosing-scrub-fabric.html`
 - `css/style.css` — all styling; `js/site.js` — mobile menu toggle (loaded on every page)
 - `images/` — logo (`logo-header.png` / `logo-white-trim.png` are cropped versions used in header/footer),
   favicon, hero photos (`hero2-<sector>.jpg` + `-768/-1536.webp` via srcset; used on home and sector pages),
   `og-image.jpg` (link-preview card), product photos
+- `videos/` — `craft-*.mp4` (muted 720×540 H.264 loops; stabilised, colour-graded, 0.8× speed, cream fades; cropped to hands/fabric, no faces or workshop
+  identifiers) + `.jpg` posters; played only on screen by `js/site.js`. Removed from the home page at the
+  founders' request (Nov 2026); files, CSS (`.craft-grid`) and JS kept for when videos return.
 
 Header nav and footer are duplicated in every page: change them in all pages together.
 Menu (founder-approved): Home · Uniforms ▾ (4 sector pages + All Uniforms) · About · Contact.
@@ -27,8 +32,9 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 
 ## Hosting
 
-- Netlify (planned): `netlify.toml` copies only public files (`*.html`, `robots.txt`, `sitemap.xml`,
-  `css/`, `js/`, `images/`) into `dist/` and publishes that — CLAUDE.md and other internal files
+- Netlify, deploys automatically from `main` (site glowing-tarsier-e85368). Work on a branch, show the
+  preview, merge to `main` only after founder approval — merging publishes. `netlify.toml` copies only public files (`*.html`, `robots.txt`, `sitemap.xml`,
+  `css/`, `js/`, `images/`, `videos/`) into `dist/` and publishes that — CLAUDE.md and other internal files
   are never deployed. Add any new public top-level file to that copy command.
 - `orders.html` + `order-desk.webmanifest` + `images/*order-desk*` icons: hidden team-only launcher for the
   Order Desk (Apps Script web app). Not linked, not in the sitemap, noindex. Opened from the home screen it shows
@@ -45,8 +51,13 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 - Colours: Brand Red #B5201B, Deep Golden Bronze #A88040, Deep Black #1A1A1A, Warm Off-White #F7F3EE
 - Never set Cormorant Garamond in all caps; never use italic DM Sans
 - No ornamental elements; no AI-generated model imagery unless explicitly approved
-- Primary CTA is WhatsApp: https://wa.me/917001761444
-- Email mechi.uniforms@gmail.com; Instagram mechi_uniforms;
+- Primary CTA is WhatsApp: https://wa.me/918250649401
+- Phones (founder-supplied, Dec 2026): WhatsApp = +91 82506 49401 (all wa.me buttons, the enquiry form, and the
+  WhatsApp card on the Contact page). Call numbers shown in every footer + Contact page: +91 77975 10044 and
+  +91 90935 67332. The old +91 70017 61444 was removed everywhere (founder request) — never re-add it.
+- Google Business Profile: https://share.google/YMsmUgdIj2UiPlhGZ (linked in every footer + contact page)
+- Email info@mechihouse.com (free ImprovMX forwarding to the founders' Gmail mechi.uniforms@gmail.com —
+  receive-only; MX + SPF TXT records live in Netlify DNS, do not delete them); Instagram mechi_uniforms;
   LinkedIn https://www.linkedin.com/company/108157450/ (public URL only, never the admin URL)
 
 ## How to work with the founders (Megha & Sanchit)
@@ -75,8 +86,8 @@ Canonical links use `https://mechihouse.com/<page>.html`.
   only for local clients on measured pieces; reorders any size.
 
 - All pages exist and every internal link works.
-- Product photos are intentionally hidden: product images were replaced with placeholder
-  tiles; only the hero/slider banners show. Photo files remain in `images/` for reuse.
+- Product photos are intentionally hidden (files remain in `images/` for reuse); no placeholder tiles
+  are shown any more. Never ship visible placeholders ("Client logo", "coming soon", empty photo boxes).
 - Working sector by sector to completion. **Next: Hospitality page**, where "complete" means
   real product photos, an accurate product list and details, reviewed/locked copy, and client proof.
 - Open questions for Hospitality: roles and garments supplied; fabrics and colours; photos
