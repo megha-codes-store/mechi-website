@@ -62,6 +62,9 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 - Email info@mechihouse.com (free ImprovMX forwarding to the founders' Gmail mechi.uniforms@gmail.com —
   receive-only; MX + SPF TXT records live in Netlify DNS, do not delete them); Instagram mechi_uniforms;
   LinkedIn https://www.linkedin.com/company/108157450/ (public URL only, never the admin URL)
+  Founders' personal LinkedIn (linked on the About page, founder-supplied Dec 2026): Megha
+  https://www.linkedin.com/in/megha-mittal-khandelwal-787282167/ · Sanchit
+  https://www.linkedin.com/in/sanchit-khandelwal-544311a1/
 
 ## How to work with the founders (Megha & Sanchit)
 
