@@ -52,6 +52,7 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 - Never set Cormorant Garamond in all caps; never use italic DM Sans
 - No ornamental elements; no AI-generated model imagery unless explicitly approved
 - Primary CTA is WhatsApp: https://wa.me/917001761444
+- Google Business Profile: https://share.google/YMsmUgdIj2UiPlhGZ (linked in every footer + contact page)
 - Email mechi.uniforms@gmail.com; Instagram mechi_uniforms;
   LinkedIn https://www.linkedin.com/company/108157450/ (public URL only, never the admin URL)
 
