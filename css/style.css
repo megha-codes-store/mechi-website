@@ -804,6 +804,11 @@ footer.site-footer {
 .sc-list li { font-size: 0.84rem; color: var(--black); padding: 9px 0; border-bottom: 1px solid var(--line); }
 .sector-card .sc-link { margin-top: auto; font-size: 0.86rem; font-weight: 600; color: var(--red); }
 
+/* Founder / company LinkedIn links (About) */
+.founder-links { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); }
+.founder-links a { font-size: 0.92rem; font-weight: 600; color: var(--red); }
+.founder-links a:hover { color: #942016; }
+
 /* ============ CRAFT VIDEOS (home) ============ */
 .craft-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
 .craft-item video {
