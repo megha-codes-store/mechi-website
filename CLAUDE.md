@@ -55,6 +55,8 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 - Phones (founder-supplied, Dec 2026): WhatsApp = +91 82506 49401 (all wa.me buttons, the enquiry form, and the
   WhatsApp card on the Contact page). Call numbers shown in every footer + Contact page: +91 77975 10044 and
   +91 90935 67332. The old +91 70017 61444 was removed everywhere (founder request) — never re-add it.
+- GSTIN (founder-supplied, checksum-verified): 19AAXFR7569N1ZQ — shown in every footer and on the Contact page.
+  Street address: NOT yet on the site — the Google profile can't be read from here; founders to paste it.
 - Google Business Profile: https://share.google/YMsmUgdIj2UiPlhGZ (linked in every footer + contact page)
 - Email info@mechihouse.com (free ImprovMX forwarding to the founders' Gmail mechi.uniforms@gmail.com —
   receive-only; MX + SPF TXT records live in Netlify DNS, do not delete them); Instagram mechi_uniforms;
