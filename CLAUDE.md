@@ -51,10 +51,10 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 - Colours: Brand Red #B5201B, Deep Golden Bronze #A88040, Deep Black #1A1A1A, Warm Off-White #F7F3EE
 - Never set Cormorant Garamond in all caps; never use italic DM Sans
 - No ornamental elements; no AI-generated model imagery unless explicitly approved
-- Primary CTA is WhatsApp: https://wa.me/917001761444
-- Phones (founder-supplied, Dec 2026): shown publicly as +91 77975 10044 and +91 90935 67332 (every footer +
-  Contact page). The old +91 70017 61444 is NOT displayed anywhere (founder request); the WhatsApp buttons
-  (wa.me/917001761444) still use it until the founders say which number WhatsApp should use.
+- Primary CTA is WhatsApp: https://wa.me/918250649401
+- Phones (founder-supplied, Dec 2026): WhatsApp = +91 82506 49401 (all wa.me buttons, the enquiry form, and the
+  WhatsApp card on the Contact page). Call numbers shown in every footer + Contact page: +91 77975 10044 and
+  +91 90935 67332. The old +91 70017 61444 was removed everywhere (founder request) — never re-add it.
 - Google Business Profile: https://share.google/YMsmUgdIj2UiPlhGZ (linked in every footer + contact page)
 - Email mechi.uniforms@gmail.com; Instagram mechi_uniforms;
   LinkedIn https://www.linkedin.com/company/108157450/ (public URL only, never the admin URL)
