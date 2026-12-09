@@ -103,6 +103,8 @@ Canonical links use `https://mechihouse.com/<page>.html`.
   clients — confirm before naming); testimonials; hospitality numbers; design/mockup process,
   MOQ, lead time, reorder handling.
 - School page copy is a first draft awaiting founder review.
+- About founder story was shortened at the founders' request (Dec 2026); do NOT re-add the "Me from Megha,
+  chi from Sanchit" name-origin line. Prefer plain sentences without em-dashes (reads less AI-written).
 - why-mechi.html was merged into about.html; headline is "The Complete Uniform Partner" (founder decision).
 - Pending brand decisions: heading font (Cormorant may change), and whether "INSTITUTIONS"
   replaces "EDUCATION" in the sector line.
