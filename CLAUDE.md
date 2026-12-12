@@ -79,8 +79,11 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 
 ## Current status (Oct 2026)
 
-- Home stats (founder-confirmed): 500+ organisations, 50,000+ employees outfitted, Pan-India delivery,
+- Home stats (founder-confirmed; raised from 500+ to 1,000+ in Dec 2026): 1,000+ organisations, 50,000+ employees outfitted, Pan-India delivery,
   international client in California, USA. ("100% quality-inspected" removed at founders' request.)
+  California, Kolkata and Bihar were removed from the reach/delivery path on home + About (Dec 2026, founder
+  request: just show Siliguri → Pan-India);
+  other mentions (About company story, footer SEO text, "international clients" stat) await a founder decision.
 - Hero photos: founder-approved AI images generated in ChatGPT (Nov 2026), text-free, in use on home + all
   sector pages; temporary until a mannequin/real shoot. Old baked-text AI banners were removed.
 - Contact page has an enquiry form that sends via WhatsApp or email (no backend).
@@ -103,6 +106,8 @@ Canonical links use `https://mechihouse.com/<page>.html`.
   clients — confirm before naming); testimonials; hospitality numbers; design/mockup process,
   MOQ, lead time, reorder handling.
 - School page copy is a first draft awaiting founder review.
+- About founder story was shortened at the founders' request (Dec 2026); do NOT re-add the "Me from Megha,
+  chi from Sanchit" name-origin line. Prefer plain sentences without em-dashes (reads less AI-written).
 - why-mechi.html was merged into about.html; headline is "The Complete Uniform Partner" (founder decision).
 - Pending brand decisions: heading font (Cormorant may change), and whether "INSTITUTIONS"
   replaces "EDUCATION" in the sector line.
