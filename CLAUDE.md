@@ -81,6 +81,8 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 
 - Home stats (founder-confirmed): 500+ organisations, 50,000+ employees outfitted, Pan-India delivery,
   international client in California, USA. ("100% quality-inspected" removed at founders' request.)
+  California was removed from the reach/delivery path and headings on home + About (Dec 2026, founder request);
+  other mentions (About company story, footer SEO text, "international clients" stat) await a founder decision.
 - Hero photos: founder-approved AI images generated in ChatGPT (Nov 2026), text-free, in use on home + all
   sector pages; temporary until a mannequin/real shoot. Old baked-text AI banners were removed.
 - Contact page has an enquiry form that sends via WhatsApp or email (no backend).
