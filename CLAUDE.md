@@ -79,7 +79,7 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 
 ## Current status (Oct 2026)
 
-- Home stats (founder-confirmed): 500+ organisations, 50,000+ employees outfitted, Pan-India delivery,
+- Home stats (founder-confirmed; raised from 500+ to 1,000+ in Dec 2026): 1,000+ organisations, 50,000+ employees outfitted, Pan-India delivery,
   international client in California, USA. ("100% quality-inspected" removed at founders' request.)
   California, Kolkata and Bihar were removed from the reach/delivery path on home + About (Dec 2026, founder
   request: just show Siliguri → Pan-India);
