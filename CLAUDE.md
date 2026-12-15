@@ -52,6 +52,12 @@ Canonical links use `https://mechihouse.com/<page>.html`.
 - Fonts: Cormorant Garamond (headings), DM Sans (body)
 - Colours: Brand Red #B5201B, Deep Golden Bronze #A88040, Deep Black #1A1A1A, Warm Off-White #F7F3EE
 - Never set Cormorant Garamond in all caps; never use italic DM Sans
+- Colour usage (founder request Dec 2026: site looked dull): full-width bands in brand colours only.
+  Red band (`.section-red`, white text): home number band + every closing CTA band. Gold band
+  (`.section-gold`, Deep Black text only, white on bronze fails contrast): founder quote (home, About) and
+  the sector pages' "why Mechi / how it works". Black band (`.section-dark`, gold eyebrow): sector intro and
+  home founder-led. Gold 4px line above the black footer; red top edge on home sector cards, gold on
+  category cards. Never put bronze text on red or white text on bronze. Keep every pairing at 4.5:1 or better.
 - No ornamental elements; no AI-generated model imagery unless explicitly approved
 - Primary CTA is WhatsApp: https://wa.me/918250649401
 - Phones (founder-supplied, Dec 2026): WhatsApp = +91 82506 49401 (all wa.me buttons, the enquiry form, and the
