@@ -107,7 +107,9 @@ Canonical links use `https://mechihouse.com/<page>.html`.
   MOQ, lead time, reorder handling.
 - School page copy is a first draft awaiting founder review.
 - About founder story was shortened at the founders' request (Dec 2026); do NOT re-add the "Me from Megha,
-  chi from Sanchit" name-origin line. Prefer plain sentences without em-dashes (reads less AI-written).
+  chi from Sanchit" name-origin line. NO em dashes (—) in public copy (founder request, Dec 2026: they read as AI-written); use commas,
+  colons, full stops or brackets. The brand name "Mechi — House of Uniforms" is the one remaining use, pending
+  a founder decision. Hyphens inside words (Pan-India, 12-hour) are fine.
 - why-mechi.html was merged into about.html; headline is "The Complete Uniform Partner" (founder decision).
 - Pending brand decisions: heading font (Cormorant may change), and whether "INSTITUTIONS"
   replaces "EDUCATION" in the sector line.
