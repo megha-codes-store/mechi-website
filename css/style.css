@@ -287,6 +287,30 @@ section.tight { padding: 50px 0; }
 .section-dark { background: var(--black); color: white; }
 .section-dark h2, .section-dark h3 { color: white; }
 .section-dark p { color: #DADADA; }
+.section-dark h4 { color: #fff; }
+.section-dark .eyebrow { color: var(--bronze); }
+.section-dark .eyebrow::before { background: var(--bronze); }
+
+/* ============ COLOUR BANDS (brand colours only) ============
+   Red band: white text. Gold band: Deep Black text (white on bronze is too low-contrast). */
+.section-red { background: var(--red); color: #fff; }
+.section-red h2, .section-red h3, .section-red h4 { color: #fff; }
+.section-red p { color: rgba(255,255,255,0.92); }
+.section-red .eyebrow { color: #fff; }
+.section-red .eyebrow::before { background: #fff; }
+.section-red .btn-primary, .section-red .btn-whatsapp { background: #fff; color: var(--red); }
+.section-red .btn-primary:hover, .section-red .btn-whatsapp:hover { background: var(--cream); }
+.section-red .btn-dark-outline { border-color: rgba(255,255,255,0.75); }
+
+.section-gold { background: var(--bronze); color: var(--black); }
+.section-gold h2, .section-gold h3, .section-gold h4, .section-gold p { color: var(--black); }
+.section-gold .eyebrow { color: var(--black); }
+.section-gold .eyebrow::before { background: var(--black); }
+.section-gold .wi-num { color: var(--black); }
+.section-gold .pull-quote p { color: var(--black); }
+.section-gold .pull-quote .attribution { color: var(--black); }
+.section-gold .btn-primary { background: var(--black); color: #fff; }
+.section-gold .whysec-item .wi-num, .section-gold .whysec-item h4, .section-gold .whysec-item p { color: var(--black); }
 
 .section-head {
   max-width: 640px;
@@ -492,6 +516,7 @@ section.tight { padding: 50px 0; }
 /* ============ FOOTER ============ */
 footer.site-footer p { color: #C8C8C8; }
 footer.site-footer {
+  border-top: 4px solid var(--bronze);
   background: var(--black);
   color: #C4C4C4;
   padding: 64px 0 24px;
@@ -776,7 +801,7 @@ footer.site-footer {
 }
 
 /* ============ TRUST BAND (no logos, reach-based) ============ */
-.trust-band { background: var(--black); padding: 46px 0; }
+.trust-band { background: var(--red); padding: 46px 0; }
 .trust-band-inner {
   display: grid; grid-template-columns: auto 1px auto 1px auto; align-items: center;
   justify-content: space-between; gap: 30px;
@@ -784,14 +809,15 @@ footer.site-footer {
 .trust-item { display: flex; align-items: center; gap: 14px; color: white; }
 .trust-item .ti-num {
   font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 700;
-  color: var(--bronze); line-height: 1;
+  color: #fff; line-height: 1;
 }
-.trust-item .ti-text { font-size: 0.82rem; color: #D6D6D6; max-width: 130px; line-height: 1.35; }
-.trust-divider { width: 1px; height: 40px; background: rgba(255,255,255,0.15); }
+.trust-item .ti-text { font-size: 0.82rem; color: rgba(255,255,255,0.92); max-width: 130px; line-height: 1.35; }
+.trust-divider { width: 1px; height: 40px; background: rgba(255,255,255,0.35); }
 
 /* ============ HOME SECTOR CARDS ============ */
 .sector-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .sector-card {
+  border-top: 3px solid var(--red);
   display: flex; flex-direction: column; padding: 30px 26px;
   background: var(--white); border: 1px solid var(--line); border-radius: 4px;
   transition: border-color .3s ease, transform .3s ease, box-shadow .3s ease;
@@ -1001,6 +1027,7 @@ footer.site-footer {
 /* --- Category cards --- */
 .cat-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
 .cat-card {
+  border-top: 3px solid var(--bronze);
   background: var(--cream); border: 1px solid var(--line); border-radius: 4px;
   padding: 26px 18px; text-align: center;
   transition: border-color .3s ease, transform .3s ease;
