@@ -50,12 +50,19 @@
 
 <section class="rack-hero" aria-label="Uniforms we make">
   <div class="container">
+    <div class="hero-split">
     <div class="rack-text">
       <h1 class="rack-title">Uniforms That Bring Teams <span>Together.</span></h1>
       <p class="rack-sub">Uniforms, workwear and customised T-shirts for teams across corporate, healthcare, hospitality, education and beyond. Made for comfort, quality and the people who wear them.</p>
       <div class="cta-row">
         <a href="contact.html" class="btn btn-primary">Contact Us</a>
         <a href="what-we-make.html" class="btn btn-outline">Explore Our Collection</a>
+      </div>
+    </div>
+      <div class="hero-video-wrap">
+        <video class="hero-video" id="hero-video" muted loop playsinline preload="metadata" poster="images/hero-uniforms-poster.jpg" aria-label="Mechi uniforms for healthcare, corporate and everyday teamwear">
+          <source src="videos/hero-uniforms.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
     <div class="stage" id="stage">
@@ -286,6 +293,19 @@
     location.href = 'mailto:info@mechihouse.com?subject=' + encodeURIComponent('Uniform enquiry: ' + org) +
       '&body=' + encodeURIComponent(message());
   });
+})();
+</script>
+<script>
+(function () {
+  var v = document.getElementById('hero-video');
+  if (!v) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { v.controls = true; return; }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) {
+      e[0].isIntersecting ? v.play().catch(function () {}) : v.pause();
+    }, { threshold: 0.25 }).observe(v);
+  } else { v.play().catch(function () {}); }
 })();
 </script>
 <script src="js/site.js" defer></script>
