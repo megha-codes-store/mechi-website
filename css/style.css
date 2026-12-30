@@ -729,7 +729,7 @@ footer.site-footer {
 .hb-caption {
   position: absolute; z-index: 2; top: 50%; transform: translateY(-50%);
   left: max(var(--gutter), calc((100% - var(--max-width)) / 2 + var(--gutter)));
-  max-width: 440px;
+  max-width: 500px;
 }
 .hb-sector {
   display: block; font-size: 0.76rem; font-weight: 600; letter-spacing: 0.16em;
@@ -740,7 +740,8 @@ footer.site-footer {
   font-size: clamp(2.6rem, 4.6vw, 4.1rem); line-height: 1.04; color: var(--black); margin-bottom: 18px;
 }
 .hb-title span { color: var(--bronze); }
-.hb-sub { font-size: 1rem; line-height: 1.65; margin-bottom: 20px; max-width: 370px; }
+.hb-sub { font-size: 1rem; line-height: 1.65; margin-bottom: 20px; max-width: 430px; }
+.hb-cta { gap: 12px; flex-wrap: wrap; justify-content: flex-start; margin: 0; }
 .hb-link { font-size: 0.9rem; font-weight: 600; color: var(--red); }
 .hb-link:hover { color: #942016; }
 .hero-banner-dots {
@@ -1168,3 +1169,29 @@ footer.site-footer {
 .photo-strip img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
 .photo-strip figcaption { padding: 12px 14px; font-size: 0.86rem; color: var(--black); text-align: center; }
 @media (max-width: 480px) { .photo-strip { gap: 12px; } .photo-strip figcaption { font-size: 0.8rem; padding: 10px 8px; } }
+
+/* ============ HOME: COLLECTION, MANUFACTURING, ENQUIRY ============ */
+.coll-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.coll-card {
+  position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start;
+  background: var(--cream-deep); border: 1px solid var(--line); border-top: 4px solid var(--red);
+  border-radius: 4px; padding: 34px 28px 30px; min-height: 340px;
+}
+.coll-mark {
+  position: absolute; right: -8px; bottom: -22px; z-index: 0; pointer-events: none; user-select: none;
+  font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 8.5rem; line-height: 1;
+  color: var(--bronze); opacity: .12; letter-spacing: -0.02em;
+}
+.coll-card h3 { position: relative; z-index: 1; font-size: 1.55rem; margin-bottom: 12px; color: var(--black); }
+.coll-card p { position: relative; z-index: 1; font-size: 0.92rem; line-height: 1.65; margin-bottom: 22px; flex: 1; }
+.coll-card .btn { position: relative; z-index: 1; padding: 11px 20px; font-size: 0.86rem; }
+.mf-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.mf-step { border-top: 2px solid var(--bronze); padding-top: 18px; }
+.mf-num { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 700; line-height: 1; color: var(--bronze); margin-bottom: 10px; }
+.mf-step h4 { font-size: 1.15rem; margin-bottom: 8px; }
+.mf-step p { font-size: 0.9rem; line-height: 1.65; }
+.home-enquiry { max-width: 760px; margin: 34px auto 0; }
+.home-enquiry .btn-primary { background: var(--red); color: #fff; }
+.home-enquiry .btn-primary:hover { background: #942016; }
+@media (max-width: 900px) { .coll-grid { grid-template-columns: repeat(2, 1fr); } .mf-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .coll-grid, .mf-grid { grid-template-columns: 1fr; } .coll-card { min-height: 0; } .coll-mark { font-size: 6.5rem; } }
